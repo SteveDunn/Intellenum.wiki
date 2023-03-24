@@ -6,7 +6,7 @@ All of these can be represented as compile time constants in C#.
 
 `decimal` is a bit different; it can be represented as a constant, but can't be fully evaluated at compile-time.
 
-Unlike tranditional enums, Intellenum supports `decimal`, as well as other types that implemented `IComparable`. 
+Unlike tranditional enums, Intellenum supports `decimal`, as well as other types that implement `IComparable`. 
 
 Things to note with custom types:
 
